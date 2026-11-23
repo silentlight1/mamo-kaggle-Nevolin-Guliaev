@@ -54,6 +54,14 @@
 
    Скрипт выполнит подготовку признаков, обучение моделей с зафиксированным `random_state` и сохранит итоговый файл `submission.csv` в корневую директорию проекта.
 
+4. **Запустите скрипта проверки evaluate_sky.py для validate.csv(при условии, что они находятся в папке src/):**
+
+   ```
+   python src/evaluate_sku.py --train data/train.csv --submission src/validation.csv --cutoff 2021-08 
+
+   ```
+
+   
 ## Метрики качества
 
 * **WAPE** (*Weighted Absolute Percentage Error*) — основная метрика соревнования, оценивающая общую долю ошибки по всем парам «SKU — месяц».
