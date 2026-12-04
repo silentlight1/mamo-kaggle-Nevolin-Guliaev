@@ -10,6 +10,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 validation.csv
+submissions.csv
 
 .DS_Store
 .vscode/
