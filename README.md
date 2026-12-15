@@ -21,7 +21,15 @@
 
 Положите исходные `train.csv`, `test.csv` и `sample_submission.csv` в локальную папку `data/`. Данные предназначены для участников курса. При работе с Git добавляйте файлы выборочно, чтобы исходные CSV остались локальными. [Kaggle Data](https://www.kaggle.com/competitions/utmn-sku-sales-forecast-2026/data)
 
+
 ## Окружение
+
+Склонируйте репозиторий и зайдите в его папку, используя следующие команды в терминале.
+
+```bash
+git clone https://github.com/silentlight1/mamo-kaggle-Nevolin-Guliaev.git
+cd mamo-kaggle-Nevolin-Guliaev
+```
 
 Используйте Python 3.14 и CPU. Команды выполняются из корня репозитория. Если локальная `.venv` уже создана, достаточно её активировать.
 
